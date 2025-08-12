@@ -1,0 +1,11 @@
+.container {
+  width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.container h1 {
+  text-align: justify;
+}

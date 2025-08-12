@@ -1,0 +1,26 @@
+.cards {
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+  gap: 25px;
+}
+
+.cards p {
+  opacity: .5;
+}
+
+.card {
+  width: 200px;
+  padding: 20px;
+  text-align: center;
+  background-color: white;
+  background-size: cover;
+  background-position: center;
+  border-radius: 4px;
+  border: 1px solid grey;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, .2);
+}
+
+.card img {
+  width: 150px;
+}
